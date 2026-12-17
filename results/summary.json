@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "synthetic": true,
+  "customers": 300,
+  "customers_who_changed_plan": 102,
+  "dimension_versions": 402,
+  "deliveries": 6250,
+  "enriched": 5742,
+  "accepted_late_within_allowed_lateness": 440,
+  "late_side_output": 258,
+  "dlq": 100,
+  "dlq_reasons": {
+    "negative_amount": 30,
+    "unknown_customer": 40,
+    "unknown_status": 30
+  },
+  "duplicates_removed": 150,
+  "reconciliation_holds": true,
+  "watermark_out_of_orderness_min": 15,
+  "allowed_lateness_min": 60,
+  "final_watermark": "2026-06-07T23:43:11Z",
+  "paid_orders_enriched": 3835,
+  "paid_revenue_enriched_usd": 978978.92,
+  "paid_revenue_in_late_side_output_usd": 45265.84,
+  "revenue_by_plan_temporal_join_usd": {
+    "starter": 320954.04,
+    "growth": 352897.23,
+    "pro": 225669.75,
+    "enterprise": 79457.9
+  },
+  "revenue_by_plan_naive_current_join_usd": {
+    "starter": 273199.5,
+    "growth": 393232.98,
+    "pro": 222707.61,
+    "enterprise": 89838.83
+  },
+  "paid_orders_misattributed_by_naive_join": 677,
+  "lag_minutes_p50": 2.8,
+  "lag_minutes_p95": 28.4,
+  "lag_minutes_max_enriched": 172.3,
+  "crash_simulation": {
+    "crash_after_deliveries": 2500,
+    "replayed_deliveries": 200,
+    "replay_outcomes": {
+      "dlq": 4,
+      "duplicate": 196
+    },
+    "double_counted_after_replay": 0
+  }
+}
